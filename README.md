@@ -1,4 +1,4 @@
-## Projectile Motion Simulator With Air Resistance 
+## Projectile Motion Simulator With Air Resistance
 A computational physics simple simulation of projectile motion including quadratic air resistance.
 
 
