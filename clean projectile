@@ -1,5 +1,6 @@
 import numpy as np
 init_u= 14
+print("initial velocity taken here is:", init_u)
 dt=0.1
 t=0
 x=[0]
