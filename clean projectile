@@ -1,0 +1,21 @@
+import numpy as np
+init_u= 14
+dt=0.1
+t=0
+x=[0]
+y=[0]
+angle= float(input("enter the launch angle:"))
+theta= np.radians(angle)
+g= 9.81
+time_of_flight= (2*init_u*np.sin(theta))/g
+for i in range (0, int(time_of_flight/dt)):
+    t+= dt
+    x.append(init_u*np.cos(theta)*t)
+    y.append(init_u*np.sin(theta)*t - 0.5*g*t**2)
+import matplotlib.pyplot as plt
+plt.plot(x, y)
+plt.title("Projectile Motion")
+plt.xlabel("Horizontal Distance (m)")
+plt.ylabel("Vertical Distance (m)")
+plt.grid()
+plt.show()
